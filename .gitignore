@@ -1,0 +1,6 @@
+output/
+.venv/
+.mplconfig/
+__pycache__/
+*.pyc
+.DS_Store
